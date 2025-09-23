@@ -1,10 +1,21 @@
-# Python-generated files
+# Python cache and bytecode
 __pycache__/
 *.py[oc]
+
+# Build artifacts
 build/
 dist/
 wheels/
 *.egg-info
 
 # Virtual environments
-.venv
+.venv/
+poetry.lock
+
+# Data files (large datasets, model checkpoints)
+data/
+*.pkl
+*.h5
+*.npy
+*.pt
+*.ckpt
